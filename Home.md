@@ -1,4 +1,4 @@
-## Module de contribution Drupal 8
+## Futur module de contribution Drupal 8
 
 Il permettra d'ajouter une Google Map avec pleins de possibilités de configuration autour du calcul d'itinéraire.
 
